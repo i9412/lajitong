@@ -10,9 +10,6 @@
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,yahoo.co.jp
 
-# 币安
-DOMAIN-SUFFIX,bnappweb.biz
-DOMAIN-SUFFIX,bscdnweb.com
-DOMAIN-SUFFIX,binance.info
+# 币安代理
 DOMAIN-SUFFIX,binance.com
 DOMAIN-SUFFIX,bnbstatic.com
