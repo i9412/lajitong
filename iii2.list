@@ -17,7 +17,8 @@ DOMAIN-SUFFIX,zbhai.us.kg
 DOMAIN-SUFFIX,zbhai.dpdns.org
 DOMAIN-SUFFIX,zbhgpt.dpdns.org
 
-
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,cloudflareclient.com
 
 
 
@@ -43,20 +44,15 @@ DOMAIN-SUFFIX,libvio.mov
 DOMAIN-SUFFIX,libvio.site
 DOMAIN-SUFFIX,libvio.life
 DOMAIN-SUFFIX,libvio.pw
+#
 
-DOMAIN-SUFFIX,imdada.cn
-
-DOMAIN,delivery-api.imdada.cn.gslb.qianxun.com
-DOMAIN,inshop.imdada.cn.gslb.qianxun.com
-DOMAIN,exp.imdada.cn.gslb.qianxun.com
-
-DOMAIN-SUFFIX,ebay.com,DIRECT
-DOMAIN-SUFFIX,ebayimg.com,DIRECT
-DOMAIN-SUFFIX,ebaystatic.com,DIRECT
-DOMAIN-SUFFIX,ebaycdn.net,DIRECT
-DOMAIN-SUFFIX,ebay-us.com,DIRECT
-DOMAIN-SUFFIX,ebaydesc.com,DIRECT
-DOMAIN-SUFFIX,ebayadservices.com,DIRECT
+DOMAIN-SUFFIX,ebay.com
+DOMAIN-SUFFIX,ebayimg.com
+DOMAIN-SUFFIX,ebaystatic.com
+DOMAIN-SUFFIX,ebaycdn.net
+DOMAIN-SUFFIX,ebay-us.com
+DOMAIN-SUFFIX,ebaydesc.com
+DOMAIN-SUFFIX,ebayadservices.com
 
 # 美团
 DOMAIN-SUFFIX,meituan.com

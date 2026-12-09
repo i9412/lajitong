@@ -23,5 +23,3 @@ IP-CIDR,2405:8100::/32,no-resolve
 IP-CIDR,2a06:98c0::/29,no-resolve
 IP-CIDR,2c0f:f248::/32,no-resolve
 
-DOMAIN-SUFFIX,cloudflare.com
-DOMAIN-SUFFIX,cloudflareclient.com
